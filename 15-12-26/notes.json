@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "title": "Node.js File Storage",
+    "content": "Updated content persisted to disk",
+    "createdAt": "2026-12-16T09:00:03.527Z",
+    "updatedAt": "2026-12-16T09:02:30.260Z"
+  },
+  {
+    "id": 3,
+    "title": "Parallel 2",
+    "content": "Second",
+    "createdAt": "2026-12-16T09:11:00.476Z",
+    "updatedAt": "2026-12-16T09:11:00.476Z"
+  }
+]

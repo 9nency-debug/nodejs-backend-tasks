@@ -1,0 +1,4 @@
+[2026-12-16T11:32:21.883Z] IP: ::ffff:127.0.0.1 | Method: GET | URL: /profile | Status: 401 | Key: none | Reason: Missing API key
+[2026-12-16T11:34:15.968Z] IP: ::ffff:127.0.0.1 | Method: GET | URL: /profile | Status: 401 | Key: wrong-*** | Reason: Invalid API key
+[2026-12-16T11:35:15.081Z] IP: ::ffff:127.0.0.1 | Method: GET | URL: /profile | Status: 401 | Key: wrong-*** | Reason: Invalid API key
+[2026-12-16T11:38:21.985Z] IP: ::ffff:127.0.0.1 | Method: GET | URL: /admin | Status: 403 | Key: user-k*** | Reason: Insufficient permissions (role: user)
