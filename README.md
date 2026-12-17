@@ -48,7 +48,7 @@ NodeTasks_Mq/
 │   |    ├── Q8/
 │   |    ├── Q9/
 │   |    └── Q10/
-|   └── Express/
+|   └── Express/                # Express Pokémon API verification captures
 ├── .gitignore
 └── README.md
 ```
